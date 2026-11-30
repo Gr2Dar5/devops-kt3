@@ -1,0 +1,23 @@
+{
+  "name": "devops-kt3",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "lint": "eslint src/",
+    "test": "jest"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "jest": "^30.3.0",
+    "supertest": "^7.2.2",
+    "eslint": "^10.16.0",
+    "@eslint/js": "^10.0.1",
+    "globals": "^16.5.0"
+  }
+}
